@@ -6,6 +6,12 @@ Dates are the day the work merged to `main`. Every pull request bumps `APP_VERSI
 Fixed or Improved; the version below must match it. Patch for fixes and small improvements,
 minor for features, major for breaking changes to saved data.
 
+## 0.7.0 — 16 December 2026 — secret scanning
+
+### Added
+
+- Gitleaks scans pull requests and pushes to `main` for leaked secrets, using its default rules without false-positive suppressions.
+
 ## 0.6.0 — 5 November 2026 — checks, changelog and version
 
 ### Added
